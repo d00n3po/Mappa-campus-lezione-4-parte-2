@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mappa Campus Universitario - Lezione 5</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>🗺️ Calcolo Percorso Campus</h1>
+
+    <!-- Menu a tendina (popolati automaticamente da locali.json) -->
+    <div class="controls">
+      <select id="select-da" onchange="aggiornaEvidenziazione()">
+        <option value="">-- Partenza --</option>
+      </select>
+
+      <select id="select-a" onchange="aggiornaEvidenziazione()">
+        <option value="">-- Destinazione --</option>
+      </select>
+    </div>
+
+    <!-- Contenitore vuoto dove verrà iniettato mappa.svg -->
+    <div id="mappa-container"></div>
+
+    <script src="dijkstra.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
